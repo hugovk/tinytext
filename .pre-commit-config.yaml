@@ -72,7 +72,7 @@ repos:
         priority: fix
 
   - repo: https://github.com/abravalheri/validate-pyproject
-    rev: "v0.27"
+    rev: v0.27
     hooks:
       - id: validate-pyproject
         priority: check

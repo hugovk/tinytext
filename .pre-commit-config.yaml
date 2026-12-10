@@ -7,14 +7,14 @@ priorities:
 
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.3
+    rev: v0.17.7
     hooks:
       - id: ruff-check
         args: [--exit-non-zero-on-fix]
         priority: fix
 
   - repo: https://github.com/psf/black-pre-commit-mirror
-    rev: 26.10.1
+    rev: 26.12.0
     hooks:
       - id: black
         priority: fix-py
@@ -46,27 +46,27 @@ repos:
         priority: fix-whitespace
 
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.39.0
+    rev: 0.40.0
     hooks:
       - id: check-github-workflows
         priority: check
       - id: check-renovate
         priority: check
 
-  - repo: https://github.com/rhysd/actionlint
-    rev: v1.7.12
+  - repo: https://github.com/kjanat/actionlint
+    rev: v1.17
     hooks:
       - id: actionlint
         priority: check
 
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.32.0
+    rev: v1.33.1
     hooks:
       - id: zizmor
         priority: check
 
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: v2.30.3
+    rev: v2.31.4
     hooks:
       - id: pyproject-fmt
         priority: fix
@@ -78,7 +78,7 @@ repos:
         priority: check
 
   - repo: https://github.com/tox-dev/tox-ini-fmt
-    rev: 1.10.1
+    rev: 1.10.6
     hooks:
       - id: tox-ini-fmt
         priority: fix
@@ -90,7 +90,7 @@ repos:
         priority: fix
 
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: v3.9.10
+    rev: v3.10.2
     hooks:
       - id: prettier
         args: [--prose-wrap=always, --print-width=88]
